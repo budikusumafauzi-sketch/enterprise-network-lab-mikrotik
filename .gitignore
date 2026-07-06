@@ -1,0 +1,20 @@
+# MikroTik Backup
+*.backup
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# VirtualBox
+*.vbox-prev

@@ -20,7 +20,7 @@ The objective is to build a structured, well-documented, and realistic network i
 
 - [x] Phase 1 - Foundation
 - [x] Phase 2 - Core Network
-- [ ] Phase 3 - Security & Routing
+- [x] Phase 3 - Security & Routing
 - [ ] Phase 4 - Enterprise Services
 - [ ] Phase 5 - Monitoring & Documentation
 
